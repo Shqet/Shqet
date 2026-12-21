@@ -138,7 +138,7 @@
 
 <br><br>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shqet&bg_color=0d1117&color=00bfff&line=0077ff&point=90e0ef&area=true&area_color=003566&hide_border=true&radius=12"/>
+<img width="100%" src="https://github-act-graph.rodriaum.com/graph?username=Shqet&bg_color=0d1117&color=00bfff&line=0077ff&point=90e0ef&area=true&area_color=003566&hide_border=true&radius=12&custom_title=%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BD%D0%B0%20GitHub"/>
 
 </div>
 
